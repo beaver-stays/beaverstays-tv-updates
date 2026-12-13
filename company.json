@@ -1,0 +1,37 @@
+{
+  "phone": "07463 904422",
+  "phoneTel": "+447463904422",
+  "email": "hello@beaverstays.com",
+  "wifiName": "Beaver Stays",
+  "wifiPass": "WelcomeBeaver5!",
+  "wifiHelp": "Capital W and capital B. It ends with the number 5 and an exclamation mark.",
+  "liveTv": { "name": "Live TV", "packages": ["com.tcl.tv", "com.tcl.tvinput", "com.google.android.tv", "com.android.tv"] },
+  "free": [
+    { "name": "BBC iPlayer", "packages": ["uk.co.bbc.iplayer"] },
+    { "name": "ITVX", "packages": ["air.ITVMobilePlayer", "com.itv.loveislandapp.tv"] },
+    { "name": "Channel 4", "packages": ["com.channel4.ondemand", "com.channel4.ondemand.tv"] },
+    { "name": "5", "packages": ["com.channel5.my5", "com.channel5.my5.tv", "com.channel5.androidtv"] },
+    { "name": "U", "packages": ["uk.co.uktv.dave", "uk.co.uktv.uktvplay", "com.uktv.play"] },
+    { "name": "Pluto TV", "packages": ["tv.pluto.android"] },
+    { "name": "Tubi", "packages": ["com.tubitv"] }
+  ],
+  "accounts": [
+    { "name": "Netflix", "packages": ["com.netflix.ninja"] },
+    { "name": "YouTube", "packages": ["com.google.android.youtube.tv"] },
+    { "name": "Prime Video", "packages": ["com.amazon.amazonvideo.livingroom"] },
+    { "name": "Disney+", "packages": ["com.disney.disneyplus"] }
+  ],
+  "approved": [
+    "com.android.vending",
+    "com.google.android.gms",
+    "com.google.android.youtube.tvmusic",
+    "com.google.android.youtube.tvkids"
+  ],
+  "checklist": [
+    "All rubbish in the bins provided",
+    "Lights and appliances off",
+    "Windows shut, door locked",
+    "Check for chargers and belongings",
+    "Report breakages by app or message"
+  ]
+}
