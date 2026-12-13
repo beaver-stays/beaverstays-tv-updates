@@ -33,5 +33,11 @@
     "Windows shut, door locked",
     "Check for chargers and belongings",
     "Report breakages by app or message"
+  ],
+  "houses": [
+    { "id": "10-shortridge-drive", "name": "10 Shortridge Drive" },
+    { "id": "7-meggitt-avenue", "name": "7 Meggitt Avenue" },
+    { "id": "7-moccasin-avenue", "name": "7 Moccasin Avenue" },
+    { "id": "11-skybridge-close", "name": "11 Skybridge Close" }
   ]
 }
