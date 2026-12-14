@@ -1,0 +1,125 @@
+{
+    "_fillIn":  [
+                    "reportUrl: add the report a problem link once it is built, then delete this _fillIn list.",
+                    "Laundry: add the washing machine and dryer settings to use."
+                ],
+    "id":  "10-shortridge-drive",
+    "name":  "10 Shortridge Drive",
+    "aerial":  false,
+    "checkoutTime":  "10:00",
+    "guidebookUrl":  "https://link.sendlink.co/qr/0IVbfU341cdt",
+    "reportUrl":  "",
+    "extendUrl":  "https://link.sendlink.co/qr/AAiVv9FP2y1N",
+    "lat":  52.423559,
+    "lon":  -1.501216,
+    "guide":  [
+                  {
+                      "title":  "Heating",
+                      "lines":  [
+                                    "There are thermostats in the hallway and the main bedroom.",
+                                    "Press the button once to boost the heating."
+                                ],
+                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                  },
+                  {
+                      "title":  "Kitchen and bins",
+                      "lines":  [
+                                    "Dishwasher tablets are under the sink.",
+                                    "Spare bin liners are in the leftmost drawer of the peninsula.",
+                                    "Bins are collected on Thursday. Please put them out on Wednesday night."
+                                ],
+                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                  },
+                  {
+                      "title":  "Laundry",
+                      "lines":  [
+                                    "The washing machine and tumble dryer are in the laundry room."
+                                ],
+                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                  },
+                  {
+                      "title":  "Parking",
+                      "lines":  [
+                                    "Two spaces on the driveway."
+                                ],
+                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                  },
+                  {
+                      "title":  "House rules",
+                      "lines":  [
+                                    "Quiet hours 23:00 to 07:00.",
+                                    "No smoking inside.",
+                                    "Only guests on the booking can stay overnight.",
+                                    "Pets only with our written permission."
+                                ],
+                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                  },
+                  {
+                      "title":  "TV and remote",
+                      "lines":  [
+                                    "Lost the remote? Use the Google TV app on your phone, joined to the Beaver Stays Wi-Fi.",
+                                    "Headphones: Settings, then Headphones, to pair Bluetooth headphones.",
+                                    "The TV turns itself off after 4 hours with no button presses."
+                                ],
+                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                  },
+                  {
+                      "title":  "Check-out",
+                      "lines":  [
+                                    "Please leave by 10:00 on your last day.",
+                                    "The front door has a smart lock. Please make sure it is locked as you leave.",
+                                    "Rubbish in the bins, lights and appliances off.",
+                                    "Check sockets for chargers."
+                                ],
+                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                  }
+              ],
+    "nearby":  {
+                   "Shops":  [
+                                 [
+                                     "Londis",
+                                     "0.3 miles, 6 min walk"
+                                 ],
+                                 [
+                                     "Aldi, Gallagher Way",
+                                     "0.8 miles, 4 min drive"
+                                 ],
+                                 [
+                                     "Boots, Jubilee Crescent",
+                                     "1.1 miles, 5 min drive"
+                                 ]
+                             ],
+                   "Food":  [
+                                [
+                                    "Yuyi Dragon Chinese takeaway",
+                                    "0.2 miles, 4 min walk"
+                                ],
+                                [
+                                    "Pizza O'More",
+                                    "0.2 miles, 4 min walk"
+                                ],
+                                [
+                                    "Stag and Pheasant pub",
+                                    "0.2 miles, 4 min walk"
+                                ],
+                                [
+                                    "Taste Of India",
+                                    "0.3 miles, 6 min walk"
+                                ]
+                            ],
+                   "Fuel":  [
+                                [
+                                    "Gulf",
+                                    "0.3 miles, 2 min drive"
+                                ],
+                                [
+                                    "BP",
+                                    "0.5 miles, 3 min drive"
+                                ],
+                                [
+                                    "Chargy electric car chargers",
+                                    "1.1 miles, 5 min drive"
+                                ]
+                            ]
+               }
+}
