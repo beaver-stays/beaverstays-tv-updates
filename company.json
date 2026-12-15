@@ -8,6 +8,7 @@
   "wifiHelp": "Capital W and capital B. It ends with the number 5 and an exclamation mark.",
   "liveTv": { "name": "Live TV", "packages": ["com.tcl.tv", "com.tcl.tvinput", "com.google.android.tv", "com.android.tv"] },
   "free": [
+    { "name": "TCL Channel", "packages": ["com.tcl.waterfall.overseas"] },
     { "name": "BBC iPlayer", "packages": ["bbc.iplayer.android", "uk.co.bbc.iplayer"] },
     { "name": "ITVX", "packages": ["air.ITVMobilePlayer", "com.itv.loveislandapp.tv"] },
     { "name": "Channel 4", "packages": ["com.channel4.ondemand", "com.channel4.ondemand.tv"] },
