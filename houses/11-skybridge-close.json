@@ -7,9 +7,9 @@
     "name":  "11 Skybridge Close",
     "aerial":  false,
     "checkoutTime":  "10:00",
-    "guidebookUrl":  "https://link.sendlink.co/qr/tCXmfPA1RA_O",
+    "guidebookUrl":  "https://guide.beaverstays.com/skybridge",
     "reportUrl":  "",
-    "extendUrl":  "https://link.sendlink.co/qr/xAABZECIla1u",
+    "extendUrl":  "https://go.beaverstays.com/extend-skybridge",
     "lat":  52.420704,
     "lon":  -1.497984,
     "guide":  [
@@ -18,7 +18,7 @@
                       "lines":  [
                                     "Each radiator has its own control. Turn the dial on a radiator up to warm that room."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/tCXmfPA1RA_O"
+                      "link":  "https://guide.beaverstays.com/skybridge"
                   },
                   {
                       "title":  "Kitchen and bins",
@@ -27,7 +27,7 @@
                                     "Dishwasher tablets are in the cupboard to the left of the dishwasher.",
                                     "Please take full bin bags to the bin store."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/tCXmfPA1RA_O"
+                      "link":  "https://guide.beaverstays.com/skybridge"
                   },
                   {
                       "title":  "Laundry",
@@ -35,14 +35,14 @@
                                     "The washing machine is in the kitchen.",
                                     "A clothes airer is provided for drying."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/tCXmfPA1RA_O"
+                      "link":  "https://guide.beaverstays.com/skybridge"
                   },
                   {
                       "title":  "Parking",
                       "lines":  [
                                     "You have 2 allocated parking spaces."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/tCXmfPA1RA_O"
+                      "link":  "https://guide.beaverstays.com/skybridge"
                   },
                   {
                       "title":  "House rules",
@@ -52,7 +52,7 @@
                                     "Only guests on the booking can stay overnight.",
                                     "Pets only with our written permission."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/tCXmfPA1RA_O"
+                      "link":  "https://guide.beaverstays.com/skybridge"
                   },
                   {
                       "title":  "TV and remote",
@@ -61,7 +61,7 @@
                                     "Headphones: Settings, then Headphones, to pair Bluetooth headphones.",
                                     "The TV turns itself off after 4 hours with no button presses."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/tCXmfPA1RA_O"
+                      "link":  "https://guide.beaverstays.com/skybridge"
                   },
                   {
                       "title":  "Check-out",
@@ -71,7 +71,7 @@
                                     "Rubbish in the bins, lights and appliances off.",
                                     "Check sockets for chargers."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/tCXmfPA1RA_O"
+                      "link":  "https://guide.beaverstays.com/skybridge"
                   }
               ],
     "nearby":  {

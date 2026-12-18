@@ -7,9 +7,9 @@
     "name":  "10 Shortridge Drive",
     "aerial":  false,
     "checkoutTime":  "10:00",
-    "guidebookUrl":  "https://link.sendlink.co/qr/0IVbfU341cdt",
+    "guidebookUrl":  "https://guide.beaverstays.com/shortridge",
     "reportUrl":  "",
-    "extendUrl":  "https://link.sendlink.co/qr/AAiVv9FP2y1N",
+    "extendUrl":  "https://go.beaverstays.com/extend-shortridge",
     "lat":  52.423559,
     "lon":  -1.501216,
     "guide":  [
@@ -19,7 +19,7 @@
                                     "There are thermostats in the hallway and the main bedroom.",
                                     "Press the button once to boost the heating."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                      "link":  "https://guide.beaverstays.com/shortridge"
                   },
                   {
                       "title":  "Kitchen and bins",
@@ -28,21 +28,21 @@
                                     "Spare bin liners are in the leftmost drawer of the peninsula.",
                                     "Bins are collected on Thursday. Please put them out on Wednesday night."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                      "link":  "https://guide.beaverstays.com/shortridge"
                   },
                   {
                       "title":  "Laundry",
                       "lines":  [
                                     "The washing machine and tumble dryer are in the laundry room."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                      "link":  "https://guide.beaverstays.com/shortridge"
                   },
                   {
                       "title":  "Parking",
                       "lines":  [
                                     "Two spaces on the driveway."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                      "link":  "https://guide.beaverstays.com/shortridge"
                   },
                   {
                       "title":  "House rules",
@@ -52,7 +52,7 @@
                                     "Only guests on the booking can stay overnight.",
                                     "Pets only with our written permission."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                      "link":  "https://guide.beaverstays.com/shortridge"
                   },
                   {
                       "title":  "TV and remote",
@@ -61,7 +61,7 @@
                                     "Headphones: Settings, then Headphones, to pair Bluetooth headphones.",
                                     "The TV turns itself off after 4 hours with no button presses."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                      "link":  "https://guide.beaverstays.com/shortridge"
                   },
                   {
                       "title":  "Check-out",
@@ -71,7 +71,7 @@
                                     "Rubbish in the bins, lights and appliances off.",
                                     "Check sockets for chargers."
                                 ],
-                      "link":  "https://link.sendlink.co/qr/0IVbfU341cdt"
+                      "link":  "https://guide.beaverstays.com/shortridge"
                   }
               ],
     "nearby":  {

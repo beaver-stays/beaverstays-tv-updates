@@ -8,9 +8,9 @@
     "name":  "7 Meggitt Avenue",
     "aerial":  false,
     "checkoutTime":  "10:00",
-    "guidebookUrl":  "",
+    "guidebookUrl":  "https://guide.beaverstays.com/meggitt",
     "reportUrl":  "",
-    "extendUrl":  "https://link.sendlink.co/qr/gVt0gP8sBSUL",
+    "extendUrl":  "https://go.beaverstays.com/extend-meggitt",
     "lat":  52.435644,
     "lon":  -1.510303,
     "guide":  [
@@ -20,7 +20,7 @@
                                     "There are thermostats in the lounge and the main bedroom.",
                                     "Press the button once to boost the heating."
                                 ],
-                      "link":  ""
+                      "link":  "https://guide.beaverstays.com/meggitt"
                   },
                   {
                       "title":  "Kitchen and bins",
@@ -29,21 +29,21 @@
                                     "Dishwasher pods are under the sink.",
                                     "Bins are collected on Thursday. Please put them out on Wednesday night."
                                 ],
-                      "link":  ""
+                      "link":  "https://guide.beaverstays.com/meggitt"
                   },
                   {
                       "title":  "Laundry",
                       "lines":  [
                                     "The washing machine and tumble dryer are in the laundry room."
                                 ],
-                      "link":  ""
+                      "link":  "https://guide.beaverstays.com/meggitt"
                   },
                   {
                       "title":  "Parking",
                       "lines":  [
                                     "Two spaces on the driveway."
                                 ],
-                      "link":  ""
+                      "link":  "https://guide.beaverstays.com/meggitt"
                   },
                   {
                       "title":  "House rules",
@@ -53,7 +53,7 @@
                                     "Only guests on the booking can stay overnight.",
                                     "Pets only with our written permission."
                                 ],
-                      "link":  ""
+                      "link":  "https://guide.beaverstays.com/meggitt"
                   },
                   {
                       "title":  "TV and remote",
@@ -62,7 +62,7 @@
                                     "Headphones: Settings, then Headphones, to pair Bluetooth headphones.",
                                     "The TV turns itself off after 4 hours with no button presses."
                                 ],
-                      "link":  ""
+                      "link":  "https://guide.beaverstays.com/meggitt"
                   },
                   {
                       "title":  "Check-out",
@@ -72,7 +72,7 @@
                                     "Rubbish in the bins, lights and appliances off.",
                                     "Check sockets for chargers."
                                 ],
-                      "link":  ""
+                      "link":  "https://guide.beaverstays.com/meggitt"
                   }
               ],
     "nearby":  {
