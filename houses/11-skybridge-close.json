@@ -16,10 +16,10 @@
     {
       "title": "Heating",
       "lines": [
-        "Each room has an electric radiator with its own controls.",
-        "Turn on the switch beside the radiator first, then set the temperature on the radiator.",
-        "If a window near a radiator is open, the radiator stops heating automatically.",
-        "Please turn the heating down or off when you go out."
+        "Each room has an electric radiator on a timer. It comes on by itself every morning and evening.",
+        "Check the switch on the wall beside the radiator is on. If the radiator screen is blank, press Back to wake it.",
+        "Want more heat? Press ADV twice for one hour. Each extra press adds an hour, up to four hours, then the timer takes over again.",
+        "Please do not change the menus or settings. If a nearby window is open, the radiator stops heating until it is closed."
       ],
       "link": ""
     },

@@ -16,9 +16,10 @@
     {
       "title": "Heating",
       "lines": [
-        "Gas central heating with two thermostats. The downstairs one is at the bottom of the stairs.",
-        "The upstairs one is in the main bedroom, to the left of the door.",
-        "Please keep it at a reasonable temperature and turn it down when you go out.",
+        "Gas central heating with two thermostats: one at the bottom of the stairs, and one in the main bedroom to the left of the door.",
+        "The heating comes on by itself at set times. Press + to make it warmer or the minus button to make it cooler, half a degree each press.",
+        "Your change lasts until the next timed change. To cancel it sooner, press the house button.",
+        "Please keep the thermostat's front cover closed, keep a reasonable temperature and turn it down when you go out.",
         "Hot water comes from a combi boiler, so it is always ready."
       ],
       "link": ""
