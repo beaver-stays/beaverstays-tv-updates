@@ -49,7 +49,8 @@
       "lines": [
         "Turn on the cooker switch on the wall before using the oven or hob.",
         "Extractor fan: use the buttons on the front of the hood.",
-        "The dishwasher is next to the sink. Tablets are provided.",
+        "The dishwasher is next to the sink. Tablets are provided and go in the drawer inside the door.",
+        "To start the dishwasher, close the door and press power. Press P until the ECO light comes on, then press Start/Pause.",
         "The air fryer is on the worktop. Please do not leave it running unattended."
       ],
       "link": ""
@@ -57,9 +58,11 @@
     {
       "title": "Laundry",
       "lines": [
-        "The washing machine and tumble dryer are in the laundry room. Tablets are on the worktop.",
-        "The dryer has no tank to empty. Please clean the lint filter after each use.",
-        "Do not leave the dryer running when you go out or go to bed."
+        "The washing machine and tumble dryer are in the laundry room. Tablets are on the worktop. Put one in the drum before your clothes.",
+        "Washing: Cottons 40°C for everyday clothes and towels, Synthetics 40°C for work shirts, or Quick for about 28 minutes. Then press Start/Pause.",
+        "Please do not use Drum Clean or the 90°C washes. Eco 40-60 takes almost 4 hours.",
+        "Drying: Cottons for everyday clothes and towels, Shirts for work shirts, or Express 30 for a small load. A full load can take 3.5 hours.",
+        "Clean the dryer filter after each use. There is no tank to empty. Do not leave it running when you go out or go to bed."
       ],
       "link": ""
     },

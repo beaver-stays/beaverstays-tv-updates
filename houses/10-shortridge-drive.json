@@ -46,8 +46,11 @@
     {
       "title": "Laundry",
       "lines": [
-        "The washing machine and tumble dryer are in the utility room. Tablets are provided.",
-        "The dryer has no water tank to empty. Please clean the lint filter after each use."
+        "The washing machine and tumble dryer are in the utility room. Tablets are provided. Put one in the drum before your clothes.",
+        "Washing: Cottons 40°C for everyday clothes and towels, Synthetic & Coloured for work shirts, or Rapid Care if you are in a hurry. Then press Play/Pause.",
+        "Please do not use Drum Clean or the 90°C wash. Eco 40-60 takes almost 4 hours.",
+        "Drying: Eco Cotton for everyday clothes, Whites for towels, Shirts for shirts, or Rapid 30 for a small load. Then press Start.",
+        "Clean the dryer filter after each use. There is no tank to empty. Do not leave it running when you go out or go to bed."
       ],
       "link": ""
     },
