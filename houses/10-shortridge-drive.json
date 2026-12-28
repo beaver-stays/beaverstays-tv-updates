@@ -19,8 +19,16 @@
         "Gas central heating with two thermostats: one at the bottom of the stairs, and one in the main bedroom to the left of the door.",
         "The heating comes on by itself at set times. Press + to make it warmer or the minus button to make it cooler, half a degree each press.",
         "Your change lasts until the next timed change. To cancel it sooner, press the house button.",
-        "Please keep the thermostat's front cover closed, keep a reasonable temperature and turn it down when you go out.",
-        "Hot water comes from a combi boiler, so it is always ready."
+        "Please keep the thermostat's front cover closed, keep a reasonable temperature and turn it down when you go out."
+      ],
+      "link": ""
+    },
+    {
+      "title": "Hot water",
+      "lines": [
+        "Hot water comes from a combi boiler in the utility room, so it is always ready.",
+        "No hot water and a blank boiler screen? Press the bottom of the white switch on the left-hand wall, just below the boiler.",
+        "Still not working? Use Contact us."
       ],
       "link": ""
     },
@@ -47,7 +55,7 @@
       "title": "Laundry",
       "lines": [
         "The washing machine and tumble dryer are in the utility room. Tablets are provided. Put one in the drum before your clothes.",
-        "Washing: Cottons 40°C for everyday clothes and towels, Synthetic & Coloured for work shirts, or Rapid Care if you are in a hurry. Then press Play/Pause.",
+        "Washing: Cottons 40°C for everyday clothes, 60°C for towels and bedding, Synthetic & Coloured for work shirts, or Rapid Care. Then press Play/Pause.",
         "Please do not use Drum Clean or the 90°C wash. Eco 40-60 takes almost 4 hours.",
         "Drying: Eco Cotton for everyday clothes, Whites for towels, Shirts for shirts, or Rapid 30 for a small load. Then press Start.",
         "Clean the dryer filter after each use. There is no tank to empty. Do not leave it running when you go out or go to bed."
@@ -109,7 +117,7 @@
     {
       "title": "House rules",
       "lines": [
-        "Quiet hours are 22:00 to 08:00.",
+        "Quiet hours are 23:00 to 07:00.",
         "No parties or gatherings.",
         "Only guests on the booking can stay overnight.",
         "Do not share access codes or keys with anyone outside the booking.",

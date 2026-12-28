@@ -47,7 +47,7 @@
         "Turn on the red switch to the left of the hob before using the oven or hob.",
         "The dishwasher needs the main switch at the far left of the worktop turned on. Tablets are provided.",
         "The dishwasher door opens slightly by itself when a cycle ends. This is normal.",
-        "Extractor fan: press the button on the hood to go through off, 1, 2 and 3."
+        "Extractor fan: far left button for the light, the next three for speeds 1 to 3. To stop it, press 1, twice if needed."
       ],
       "link": ""
     },
@@ -78,7 +78,7 @@
     {
       "title": "EV charging",
       "lines": [
-        "A 7kW Type 2 charger is free to use. Bring your own cable.",
+        "A 7kW Type 2 charger is free to use, one car at a time. Bring your own cable.",
         "Plug in and leave it. It charges from 04:00 to 07:00, 13:00 to 16:00 and 22:00 to midnight."
       ],
       "link": ""
@@ -105,7 +105,7 @@
     {
       "title": "House rules",
       "lines": [
-        "Quiet hours are 22:00 to 08:00.",
+        "Quiet hours are 23:00 to 07:00.",
         "No parties or gatherings.",
         "Only guests on the booking can stay overnight.",
         "Do not share access codes or keys with anyone outside the booking.",

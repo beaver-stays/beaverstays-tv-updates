@@ -65,6 +65,13 @@
       "link": ""
     },
     {
+      "title": "Patio",
+      "lines": [
+        "The patio is at the back of the house. Reach it through the rear doors, or the gate from the parking area."
+      ],
+      "link": ""
+    },
+    {
       "title": "If something goes wrong",
       "lines": [
         "The fuse box is to the left of the front door. Switch back on anything that has tripped.",
@@ -85,7 +92,7 @@
     {
       "title": "House rules",
       "lines": [
-        "Quiet hours are 22:00 to 08:00.",
+        "Quiet hours are 23:00 to 07:00.",
         "No parties or gatherings.",
         "Only guests on the booking can stay overnight.",
         "Do not share access codes or keys with anyone outside the booking.",

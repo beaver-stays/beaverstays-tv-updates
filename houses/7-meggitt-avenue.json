@@ -28,19 +28,21 @@
     {
       "title": "Boiler",
       "lines": [
-        "The boiler is in the laundry room. Normal pressure is 1 to 1.5 bar.",
-        "No heating or hot water? Check the display. If there is an error code, press reset once and wait a minute or two.",
-        "If it still does not work, contact us with the code. Please do not open the boiler cover."
+        "The boiler is in the laundry room. 00 on screen means ready. The far left gauge should read 1 to 1.5 bar.",
+        "Blank screen? Press the bottom of the white switch marked Boiler, on the wall below the boiler on the left.",
+        "Check the knob on the far right is turned fully right, to the picture of a tap and radiator.",
+        "F or L code on the screen? Press Restart once and wait two minutes. Please do not press it again.",
+        "Low pressure or still not working? Send us photos of the screen and gauge. Do not top up, touch the pipes or open the cover."
       ],
       "link": ""
     },
     {
       "title": "Shower and bath",
       "lines": [
-        "Both bathrooms have electric showers. Pull the ceiling cord first and the red light comes on.",
+        "The family bathroom has an electric shower over the bath. Pull the ceiling cord first and the small red light comes on.",
         "Set the flow to Eco, Low or High, then turn the temperature dial: left for colder, right for hotter.",
-        "Too hot? Turn the flow up. Too cool? Turn the flow down.",
-        "When you are done, turn the shower off and pull the cord again."
+        "When you are done, turn the shower off and pull the cord again.",
+        "The en suite in Bedroom 4 has a thermostatic shower, which keeps the water at the temperature you set."
       ],
       "link": ""
     },
@@ -59,7 +61,7 @@
       "title": "Laundry",
       "lines": [
         "The washing machine and tumble dryer are in the laundry room. Tablets are on the worktop. Put one in the drum before your clothes.",
-        "Washing: Cottons 40°C for everyday clothes and towels, Synthetics 40°C for work shirts, or Quick for about 28 minutes. Then press Start/Pause.",
+        "Washing: Cottons 40°C for everyday clothes, 60°C for towels and bedding, Synthetics 40°C for work shirts, or Quick. Then press Start/Pause.",
         "Please do not use Drum Clean or the 90°C washes. Eco 40-60 takes almost 4 hours.",
         "Drying: Cottons for everyday clothes and towels, Shirts for work shirts, or Express 30 for a small load. A full load can take 3.5 hours.",
         "Clean the dryer filter after each use. There is no tank to empty. Do not leave it running when you go out or go to bed."
@@ -69,8 +71,9 @@
     {
       "title": "Bins",
       "lines": [
-        "The bins are opposite the house, next to the knee rails: one for rubbish and one for recycling.",
+        "The bins are opposite the house, next to the knee rails: green lid for rubbish, blue lid for recycling.",
         "Collection is on Thursdays, one bin each week. The bins stay out and the council takes the right one.",
+        "Rinse recycling and leave out plastic bags. There is no food waste bin, so bag food waste and put it in the green bin.",
         "Please bag your rubbish and close the lids. If a bin is full, contact us."
       ],
       "link": ""
@@ -80,6 +83,13 @@
       "lines": [
         "The driveway has 2 spaces, and you can also park on Meggitt Avenue or Swallow Road.",
         "Please do not block the path or the neighbours' driveways. The garage is not for guest use."
+      ],
+      "link": ""
+    },
+    {
+      "title": "Workspace",
+      "lines": [
+        "The dining table in the kitchen diner seats 6 and works as a shared workspace. There is no separate desk."
       ],
       "link": ""
     },
@@ -104,7 +114,8 @@
       "title": "Safety",
       "lines": [
         "The smoke alarms are linked, so if one sounds they all sound. There is a heat alarm in the kitchen.",
-        "There is a carbon monoxide alarm near the boiler. If it sounds, open the doors and windows, leave and call 999.",
+        "The carbon monoxide alarm is on the laundry room ceiling. If it sounds, open the doors and windows, leave and call 999.",
+        "The fire extinguisher and fire blanket are in the kitchen, on the wall towards the laundry room.",
         "If the fire alarm sounds, leave straight away and call 999."
       ],
       "link": ""
@@ -112,7 +123,7 @@
     {
       "title": "House rules",
       "lines": [
-        "Quiet hours are 22:00 to 08:00.",
+        "Quiet hours are 23:00 to 07:00.",
         "No parties or gatherings.",
         "Only guests on the booking can stay overnight.",
         "Do not share access codes or keys with anyone outside the booking.",
@@ -138,6 +149,7 @@
         "Please leave by 10:00 on your last day.",
         "Switch off all lights, heating and appliances.",
         "Close and lock all windows and doors.",
+        "Lock the front door, put the keys back in the key box next to it and turn the dials to hide the code.",
         "Take all your belongings with you."
       ],
       "link": ""
