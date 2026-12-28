@@ -27,8 +27,10 @@
       "title": "Hot water",
       "lines": [
         "Hot water comes from a heat pump and is stored in a tank.",
-        "After a lot of hot water is used, the tank takes a while to heat up again. Space out showers if you can.",
-        "Not hot enough? Press Menu on the heat pump controller, turn the dial to BOOST, choose YES, then press Menu again."
+        "After a few showers close together it can take several hours to warm up again. An electric heater helps when it runs low.",
+        "Still no hot water after waiting? Contact us. The tank is in the locked store room and we will give you the code.",
+        "To boost: on the side of the tank, press Menu, turn the dial to BOOST and press it in.",
+        "Turn to YES, press the dial again, then press Menu. Close the store room door afterwards."
       ],
       "link": ""
     },
@@ -86,10 +88,11 @@
     {
       "title": "If something goes wrong",
       "lines": [
-        "The fuse box and stop cock are in the store room. The access code is in your guidebook.",
-        "No power? If the neighbours are also off, it is a power cut. If not, reset the switch in the fuse box.",
-        "Water leak? Turn off the stop cock, then contact us.",
-        "Still stuck? Use Contact us. In an emergency, call 999."
+        "The fuse box, stop cock and hot water tank are in the locked store room. Contact us for the code.",
+        "No power? If the neighbours are also off, it is a power cut. If not, contact us, then reset the switch in the fuse box.",
+        "Water leak? Contact us straight away for the code, then turn off the stop cock.",
+        "Please leave the other settings and everything on the shelves alone.",
+        "In an emergency, call 999."
       ],
       "link": ""
     },
