@@ -35,9 +35,11 @@
     {
       "title": "Kitchen",
       "lines": [
-        "Turn on the wall switch near the hob before using the gas hob or oven.",
-        "Extractor fan: press on, then choose low, medium or high. Press off when you are done.",
-        "Coffee machine: fill the tank, put a T DISC in barcode down, close the head and press start."
+        "Check the three wall switches to the right of the hob are all on. Leave the single switch on the far right alone.",
+        "Gas hob, no pan on: push a knob down, turn it anticlockwise to high and press the round button in front. Once lit, hold the knob 5 seconds.",
+        "Not lit after 15 seconds? Turn it off and wait a minute. When you finish, turn it off and check the flame is out.",
+        "Oven: right knob for how to cook, left knob for temperature. The red light goes off when it is ready. Turn both off afterwards.",
+        "Extractor: use the sliders under the front edge. Coffee machine: fill the tank, T DISC in barcode down, close the head, press start."
       ],
       "link": ""
     },
@@ -59,8 +61,9 @@
     {
       "title": "Parking",
       "lines": [
-        "There is 1 space directly behind the house, reached from the access road off Ross Walk.",
-        "If it is taken, there is on-street parking nearby."
+        "There is 1 unmarked space directly behind the house, reached by the access road off Moccasin Avenue, near Ross Walk.",
+        "To get to the front door, take the walkway beside the house, on the right as you look from the car park.",
+        "If the space is taken, there is on-street parking nearby."
       ],
       "link": ""
     },
@@ -84,8 +87,10 @@
     {
       "title": "Safety",
       "lines": [
-        "There are smoke alarms in both hallways and a heat alarm in the kitchen.",
-        "The fire extinguisher and fire blanket are on the kitchen wall. If an alarm sounds, leave and call 999."
+        "There are smoke alarms in both hallways, and a heat alarm and a carbon monoxide alarm in the kitchen.",
+        "The fire extinguisher and fire blanket are on the kitchen wall. If the fire alarm sounds, leave and call 999.",
+        "Smell gas or hear the carbon monoxide alarm? Do not touch any switches. Open the doors and go outside.",
+        "Then call the gas emergency line (the number is in your guidebook), and then call us."
       ],
       "link": ""
     },

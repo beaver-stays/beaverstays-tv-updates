@@ -16,7 +16,7 @@
     {
       "title": "Heating",
       "lines": [
-        "Each room has an electric radiator on a timer. It comes on by itself every morning and evening.",
+        "Each room has an electric radiator on a timer. It comes on by itself every morning, afternoon and evening, a little lower from 16:00 to 19:00.",
         "Check the switch on the wall beside the radiator is on. If the radiator screen is blank, press Back to wake it.",
         "Want more heat? Press ADV twice for one hour. Each extra press adds an hour, up to four hours, then the timer takes over again.",
         "Please do not change the menus or settings. If a nearby window is open, the radiator stops heating until it is closed."
@@ -26,7 +26,7 @@
     {
       "title": "Hot water",
       "lines": [
-        "Hot water comes from a heat pump and is stored in a tank.",
+        "Hot water comes from a heat pump and is stored in a tank. The tank does not heat up between 16:00 and 19:00.",
         "After a few showers close together it can take several hours to warm up again. An electric heater helps when it runs low.",
         "Still no hot water after waiting? Contact us. The tank is in the locked store room and we will give you the code.",
         "To boost: on the side of the tank, press Menu, turn the dial to BOOST and press it in.",
