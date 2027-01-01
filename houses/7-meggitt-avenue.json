@@ -18,17 +18,17 @@
       "title": "Heating",
       "lines": [
         "Gas central heating with two zones. The downstairs thermostat is in the living room, to the right of the double doors. The upstairs one is in Bedroom 4.",
-        "It comes on by itself, warm in the early morning and evening, with a lower background temperature at other times. Please leave the timer settings and front cover alone.",
-        "Want it warmer? Press the up button on that floor's thermostat, or down for cooler. Your change lasts until the next timed change.",
-        "Use the radiator valves to set each room, and turn them down in rooms you are not using. Please do not cover the radiators or dry clothes on them.",
-        "Hot water comes from the combi boiler, so it is always ready."
+        "It comes on by itself, warm in the early morning and evening, with a lower background temperature at other times.",
+        "To change it, press the round button if the screen is dark, then tap the up or down arrow. Your change lasts until the next timed change.",
+        "You can set upstairs from 16°C to 22°C and downstairs from 15°C to 22°C. The other settings are locked.",
+        "Use the radiator valves to set each room, but leave the one in Bedroom 4 as it is. Please do not cover radiators or dry clothes on them."
       ],
       "link": ""
     },
     {
       "title": "Boiler",
       "lines": [
-        "The boiler is in the laundry room. 00 on screen means ready. The far left gauge should read 1 to 1.5 bar.",
+        "The boiler is in the laundry room and gives instant hot water. 00 on screen means ready. The far left gauge should read 1 to 1.5 bar.",
         "Blank screen? Press the bottom of the white switch marked Boiler, on the wall below the boiler on the left.",
         "Check the knob on the far right is turned fully right, to the picture of a tap and radiator.",
         "F or L code on the screen? Press Restart once and wait two minutes. Please do not press it again.",
@@ -49,8 +49,8 @@
     {
       "title": "Kitchen",
       "lines": [
-        "Turn on the red cooker switch on the wall, to the right of the hob, before using the oven or hob.",
-        "Oven: press both knobs so they pop out. The left knob picks how to cook and the right sets the temperature.",
+        "Turn on the red cooker switch, to the right of the hob, before cooking. Hob: turn a knob from 1 to 12 (hottest). Red lights mean a ring is still hot.",
+        "Oven: press both knobs so they pop out. Left knob to the fan in a circle for most food, right knob for temperature. Turn both off afterwards.",
         "Extractor: far left button for the light, 1 to 3 for speed, 1 to stop (twice if needed). Not working? Check the Cooker hood switch.",
         "Dishwasher: put a tablet in the drawer inside the door. Close, press power, press P until ECO lights, then Start/Pause.",
         "The fridge water dispenser is not plumbed in. Fill the tank inside the door through its small lid."

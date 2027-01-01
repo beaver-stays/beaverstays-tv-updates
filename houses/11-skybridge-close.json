@@ -18,7 +18,8 @@
       "lines": [
         "Each room has an electric radiator on a timer. It comes on by itself every morning, afternoon and evening, a little lower from 16:00 to 19:00.",
         "Check the switch on the wall beside the radiator is on. If the radiator screen is blank, press Back to wake it.",
-        "Want more heat? Press ADV twice for one hour. Each extra press adds an hour, up to four hours, then the timer takes over again.",
+        "Want more heat? Press ADV twice, until the screen shows +1, for one hour. Each extra press adds an hour, up to +4.",
+        "Gone past +4? Keep pressing until you see +1 again. After a boost, the timer takes over again.",
         "Please do not change the menus or settings. If a nearby window is open, the radiator stops heating until it is closed."
       ],
       "link": ""
